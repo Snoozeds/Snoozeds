@@ -8,7 +8,7 @@ My name is Valerie and I'm a self-taught developer & programmer from England, UK
   <li><a href="https://github.com/Snoozeds/PD3AudioModder">PD3AudioModder</a> - A small program for editing PAYDAY 3's audio files.</li>
   <li><a href="https://github.com/Snoozeds/SoDTools">SoDTools</a> - A website that lets users view information about their Shadows of Doubt city.</li>
 </ul>
-I am also working on making my own game in Godot, making the entire game by myself, including models, music, sound effects, and code.
+I'm currently not really maintaining said projects, as I am dealing with an unstable living situation for the time being. If that changes, and I gain the motivation to update said projects, then I will do so.
 <hr>
 </div>
 
